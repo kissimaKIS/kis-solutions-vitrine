@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fiche détaillée d’un logiciel KIS Solutions.">
+  <meta name="theme-color" content="#f8f8f5">
+  <title>Fiche produit — KIS Solutions</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/site-config.js"></script>
+  <script defer src="assets/js/products.js"></script>
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body>
+  <div data-site-header></div>
+  <main id="contenu" data-product-detail>
+    <section class="product-detail-hero wrap">
+      <div class="product-detail-copy">
+        <a class="back-link" href="catalogue.html">← Tous les produits</a>
+        <p class="eyebrow" data-product-category></p>
+        <h1 data-product-name></h1>
+        <p class="product-detail-lead" data-product-summary></p>
+        <div class="tag-row" data-product-tags></div>
+        <div class="button-row">
+          <a class="button button-primary" data-product-request href="contact.html#demande">Demander une présentation <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <figure class="detail-cover screenshot-frame">
+        <img data-product-cover alt="" fetchpriority="high">
+        <figcaption data-product-cover-caption></figcaption>
+      </figure>
+    </section>
+
+    <section class="section wrap product-facts-section">
+      <div class="product-facts-layout">
+        <div>
+          <p class="eyebrow">Le produit</p>
+          <h2>Conçu pour votre quotidien.</h2>
+          <p class="section-intro" data-product-audience></p>
+        </div>
+        <ul class="feature-list" data-product-features></ul>
+      </div>
+      <div class="product-special" data-product-special></div>
+    </section>
+
+    <section class="section section-tint" data-gallery-section>
+      <div class="wrap">
+        <div class="section-heading">
+          <p class="eyebrow">Dans le logiciel</p>
+          <h2>Quelques écrans réels.</h2>
+          <p class="section-intro">Ces captures proviennent des logiciels présentés.</p>
+        </div>
+        <div class="gallery-grid" data-product-gallery></div>
+      </div>
+    </section>
+
+    <section class="offline-note wrap">
+      <span class="offline-icon" aria-hidden="true">⌁</span>
+      <p><strong>Hors connexion :</strong> tous les logiciels KIS fonctionnent sans Internet, sauf pour l’activation de la licence.</p>
+    </section>
+    <section class="contact-callout wrap product-callout">
+      <div>
+        <p class="eyebrow eyebrow-light">Une question sur ce logiciel&nbsp;?</p>
+        <h2>Parlons de votre projet.</h2>
+        <p>Préparez une demande avec le nom de ce produit.</p>
+      </div>
+      <a class="button button-light" data-product-request-bottom href="contact.html#demande">Préparer une demande <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+  <section class="wrap not-found" data-product-not-found hidden>
+    <p class="eyebrow">Fiche introuvable</p>
+    <h1>Ce produit n’existe pas dans le catalogue.</h1>
+    <a class="button button-primary" href="catalogue.html">Retour au catalogue</a>
+  </section>
+  <div data-site-footer></div>
+</body>
+</html>

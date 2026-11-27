@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Le catalogue des neuf logiciels KIS Solutions, avec leurs usages, appareils et captures réelles.">
+  <meta name="theme-color" content="#f8f8f5">
+  <title>Catalogue des produits — KIS Solutions</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/site-config.js"></script>
+  <script defer src="assets/js/products.js"></script>
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body>
+  <div data-site-header></div>
+  <main id="contenu">
+    <section class="page-intro wrap">
+      <p class="eyebrow">Catalogue KIS Solutions</p>
+      <h1>Choisissez votre domaine.</h1>
+      <p>Neuf logiciels pour des activités différentes. Comparez les domaines et ouvrez les fiches détaillées.</p>
+    </section>
+    <section class="catalogue-section wrap" aria-label="Catalogue des produits">
+      <div class="catalogue-toolbar">
+        <label class="search-field"><span class="visually-hidden">Rechercher un produit</span><span aria-hidden="true">⌕</span><input type="search" data-product-search placeholder="Rechercher un logiciel" autocomplete="off"></label>
+        <label class="select-field"><span class="visually-hidden">Filtrer par domaine</span><select data-category-select><option value="all">Tous les domaines</option><option value="commerce">Commerce</option><option value="education">Éducation</option><option value="pointage">Présences</option><option value="sport">Sport</option><option value="elevage">Élevage</option><option value="services">Services</option></select></label>
+        <p class="result-count" data-result-count aria-live="polite"></p>
+      </div>
+      <div class="product-grid" data-product-grid></div>
+      <p class="empty-state" data-empty-state hidden>Aucun produit ne correspond à cette recherche.</p>
+    </section>
+    <section class="offline-note wrap">
+      <span class="offline-icon" aria-hidden="true">⌁</span>
+      <p><strong>Fonctionnement hors connexion :</strong> tous les logiciels fonctionnent sans Internet, sauf pour l’activation de la licence.</p>
+    </section>
+  </main>
+  <div data-site-footer></div>
+</body>
+</html>
