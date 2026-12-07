@@ -33,7 +33,7 @@
     if (number) {
       return `<a class="${className}" href="https://wa.me/${number}" target="_blank" rel="noopener noreferrer">${escapeHTML(label)} <span aria-hidden="true">↗</span></a>`;
     }
-    return `<button class="${className}" type="button" data-whatsapp title="Numéro WhatsApp à confirmer">${escapeHTML(label)} <span aria-hidden="true">↗</span></button>`;
+    return `<button class="${className}" type="button" data-whatsapp title="Contact WhatsApp indisponible">${escapeHTML(label)} <span aria-hidden="true">↗</span></button>`;
   }
 
   function renderHeader() {
@@ -99,7 +99,7 @@
           </div>
           <div class="footer-bottom">
             <p>Kissima Informatique Services</p>
-            <p class="footer-legal">KIS Solutions est sa marque et son activité d’édition logicielle, sans reconnaissance juridique indépendante. Entreprise mère officiellement reconnue depuis 2011.</p>
+            <p class="footer-legal">KIS Solutions est la marque logicielle de Kissima Informatique Services (KIS).</p>
           </div>
         </div>
       </footer>`;
@@ -222,8 +222,8 @@
   function updateContactStatus() {
     const email = String(config.email || "").trim();
     const whatsapp = configuredWhatsApp();
-    document.querySelectorAll("[data-email-status]").forEach((node) => { node.textContent = email || "Adresse à confirmer"; });
-    document.querySelectorAll("[data-whatsapp-status]").forEach((node) => { node.textContent = whatsapp ? `+${whatsapp}` : "Numéro à confirmer"; });
+    document.querySelectorAll("[data-email-status]").forEach((node) => { node.textContent = email || "Coordonnée indisponible"; });
+    document.querySelectorAll("[data-whatsapp-status]").forEach((node) => { node.textContent = whatsapp ? `+${whatsapp}` : "Coordonnée indisponible"; });
     document.querySelectorAll("[data-email-link]").forEach((link) => {
       if (email) link.href = `mailto:${email}`;
       else link.removeAttribute("href");
@@ -308,7 +308,7 @@
         status.classList.remove("is-error");
       } else {
         downloadRequest(data);
-        status.textContent = "Aucune coordonnée de réception n’est configurée. La demande a été téléchargée sur cet appareil, sans être envoyée.";
+        status.textContent = "La demande a été enregistrée dans un fichier. Transmettez-la à KIS par e-mail ou WhatsApp.";
         status.classList.remove("is-error");
       }
     });
@@ -319,7 +319,7 @@
     if (!button) return;
     const number = configuredWhatsApp();
     if (!number) {
-      toast("Le numéro WhatsApp de KIS Solutions reste à confirmer.");
+      toast("Le contact WhatsApp est indisponible pour le moment.");
       return;
     }
     window.open(`https://wa.me/${number}`, "_blank", "noopener,noreferrer");

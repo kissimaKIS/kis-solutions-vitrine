@@ -10,9 +10,9 @@ window.KIS_PRODUCTS = [
     audience: "Commerces de gros et de détail, quincailleries et activités de vente.",
     features: [
       "Gestion des clients et des fournisseurs.",
-      "Facturation, suivi des crédits, caisse et vente rapide selon l’édition.",
-      "Suivi des paiements et rapports de gestion, mentionnés dans la fiche.",
-      "Gestion du stock, alertes de seuil et historique des mouvements selon l’édition.",
+      "Facturation, suivi des crédits, caisse et vente rapide, selon l’édition.",
+      "Suivi des paiements et rapports de gestion, selon l’édition.",
+      "Gestion du stock, alertes de seuil et historique des mouvements, selon l’édition.",
       "Documents d’impression, bordereaux de livraison et sauvegardes automatiques ou manuelles."
     ],
     cardImage: "assets/images/kis-pro/cover.webp",
@@ -23,7 +23,7 @@ window.KIS_PRODUCTS = [
       { src: "assets/images/kis-pro/detail-2.webp", caption: "Gestion de stock", alt: "Capture réelle de l’écran de gestion de stock de KIS Pro" }
     ],
     matrix: {
-      title: "Fonctions indiquées par édition",
+      title: "Fonctionnalités selon l’édition",
       columns: ["KIS Facturation", "KIS Stock", "KIS Business", "KIS Business Pro"],
       rows: [
         ["Clients", [1, 0, 1, 1]],
@@ -59,8 +59,8 @@ window.KIS_PRODUCTS = [
     features: [
       "Inscriptions, bulletins, cartes scolaires et présence des élèves et du personnel.",
       "Administration, pédagogie, vie scolaire, finances, budgets et saisie des bulletins.",
-      "Accès sur le réseau local depuis d’autres PC et tablettes via un navigateur; le document ne décrit pas un fonctionnement multiposte natif.",
-      "Documents cités : fiches scolaires, certificats de transfert et de fréquentation, rapport de rentrée."
+      "Accès depuis d’autres PC et tablettes sur le réseau local via un navigateur.",
+      "Édition de fiches scolaires, certificats de transfert et de fréquentation, et rapports de rentrée."
     ],
     cardImage: "assets/images/kis-kalanso/cover.webp",
     cardAlt: "Capture du tableau de bord de KIS Kalanso",
@@ -82,8 +82,8 @@ window.KIS_PRODUCTS = [
     features: [
       "Leçons et exercices interactifs utilisables sans connexion Internet.",
       "Ajout possible de matières et de leçons.",
-      "Le document décrit un studio permettant aux enseignants de créer leurs propres leçons.",
-      "La fiche annonce trois exemples gratuits de leçons et exercices en anglais et en informatique par classe, ainsi qu’une leçon de français pour la 9e année."
+      "Studio de création de leçons interactives pour les enseignants.",
+      "Exemples gratuits de leçons et d’exercices en anglais et en informatique par classe, avec une leçon de français pour la 9e année."
     ],
     cardImage: "assets/images/kis-cours/cover.webp",
     cardAlt: "Capture d’une leçon interactive de KIS Cours",
@@ -180,10 +180,10 @@ window.KIS_PRODUCTS = [
     audience: "Éleveurs de volailles.",
     features: [
       "Suivi de l’incubation et des activités de couveuse.",
-      "La fiche mentionne les productions de ponte et de chair.",
-      "Gestion des clients de la couveuse, citée dans la fiche.",
+      "Suivi des productions de ponte et de chair.",
+      "Gestion des clients de la couveuse.",
       "Suivi des ventes, des finances et des statistiques.",
-      "Fonctionnement hors connexion et documents PDF cités dans la fiche."
+      "Utilisation hors connexion et documents PDF."
     ],
     cardImage: "assets/images/kis-elevage/cover.webp",
     cardAlt: "Capture de l’accueil de KIS Élevage sur Android",
@@ -204,8 +204,8 @@ window.KIS_PRODUCTS = [
     devices: ["Android"],
     audience: "Éleveurs de bétail et personnel de santé animale.",
     features: [
-      "Espèces citées : ovins, bovins, caprins et lapins.",
-      "La fiche mentionne le suivi du troupeau, de la santé et de la reproduction.",
+      "Suivi des élevages de moutons, bovins, chèvres et lapins.",
+      "Suivi du troupeau, de la santé et de la reproduction.",
       "Suivi des ventes et des dépenses.",
       "Fonctionnement hors connexion après activation de la licence."
     ],
@@ -229,8 +229,7 @@ window.KIS_PRODUCTS = [
     features: [
       "Gestion des clients, rendez-vous et affectations.",
       "Suivi des étapes d’intervention.",
-      "La fiche mentionne aussi les devis, la facturation, les notifications et les rapports.",
-      "WhatsApp est cité dans le document; la modalité d’utilisation reste à préciser."
+      "Gestion des devis, de la facturation, des notifications et des rapports."
     ],
     cardImage: "assets/images/kis-planner/cover.webp",
     cardAlt: "Capture de l’accueil de KIS Planner sur Android",
